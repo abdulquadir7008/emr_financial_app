@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "payApp",
-    "slug": "payApp",
+    "name": "emrFinacial",
+    "slug": "emrfinancial",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -15,7 +15,10 @@
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
-      }
+      },
+      "package": "com.quadir7008.emrFinacial",
+      "softwareKeyboardLayoutMode": "pan",
+      "windowSoftInputMode": "adjustResize"
     },
     "web": {
       "bundler": "metro",
@@ -32,10 +35,19 @@
           "resizeMode": "contain",
           "backgroundColor": "#ffffff"
         }
-      ]
+      ],
+      "expo-font",
+      "expo-web-browser"
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "3956f733-6230-4968-aea2-64162baed183"
+      }
+    },
+    "owner": "quadir7008"
   }
 }
